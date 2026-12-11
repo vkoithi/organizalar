@@ -1,0 +1,45 @@
+// Define quais informações e funções o componente recebe.
+type ExpenseCardProps = {
+  name: string
+  situation: string
+  value: number
+  dueDate: string
+
+  // Função recebida do App para excluir a despesa.
+  onRemoveExpense: () => void
+
+  // Função recebida do App para marcar como paga.
+  onMarkPaid: () => void
+}
+
+function ExpenseCard(props: ExpenseCardProps) {
+  return (
+    <section>
+        
+      {/* Informações da despesa */}
+      <h2>{props.name}</h2>
+      <span>{props.situation}</span>
+
+      <p>R$ {props.value}</p>
+      <p>{props.dueDate}</p>
+
+      {/* Executa a função recebida quando o usuário clica. */}
+      <button
+        type="button"
+        onClick={props.onMarkPaid}
+      >
+        Marcar como paga
+      </button>
+
+      {/* Remove apenas a despesa correspondente. */}
+      <button
+        type="button"
+        onClick={props.onRemoveExpense}
+      >
+        Excluir despesa
+      </button>
+    </section>
+  )
+}
+
+export default ExpenseCard
