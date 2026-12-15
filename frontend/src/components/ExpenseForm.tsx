@@ -68,7 +68,7 @@ function ExpenseForm(props: ExpenseFormProps) {
       </label>
 
       {/* Campo para informar o valor. */}
-      <label htmlFor="value">
+      <label htmlFor="value">Ftota
         Valor
         <input
           type="number"

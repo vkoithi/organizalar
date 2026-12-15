@@ -23,14 +23,16 @@ function ExpenseCard(props: ExpenseCardProps) {
       <p>R$ {props.value}</p>
       <p>{props.dueDate}</p>
 
-      {/* Executa a função recebida quando o usuário clica. */}
-      <button
-        type="button"
-        onClick={props.onMarkPaid}
-      >
+      {/* Exibe o botão somente quando a despesa estiver pendente. */}
+      {props.situation === "Pendente" &&(
+        <button
+          type="button"
+          onClick={props.onMarkPaid}
+        >
         Marcar como paga
-      </button>
-
+        </button>
+      )}
+      
       {/* Remove apenas a despesa correspondente. */}
       <button
         type="button"

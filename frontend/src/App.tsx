@@ -6,6 +6,7 @@ import { useState } from "react"
 import Header from "./components/Header"
 import ExpenseCard from "./components/ExpenseCard"
 import ExpenseForm from "./components/ExpenseForm"
+import Dashboard from "./components/Dashboard"
 
 // Importação do tipo que representa uma despesa.
 import type { Expense } from "./types/expense"
@@ -36,6 +37,22 @@ function App() {
       dueDate: "25/11/2026"
     }
   ])
+
+  const totalExpenses = expenses.reduce((total, expense) => {
+    return total + expense.value
+  }, 0)
+
+  const paidExpenses = expenses.filter((paid) => {
+    return paid.situation === "Pago"
+  })
+
+  const resultExpenses = paidExpenses.reduce((total, expense) => {
+    return total + expense.value 
+  }, 0)
+
+  const pendingExpenses = totalExpenses - resultExpenses
+
+  console.log(resultExpenses)
 
   /** CADASTRAR DESPESA *
    * Recebe os dados enviados pelo ExpenseForm.
@@ -141,6 +158,13 @@ function App() {
           Um sistema feito para ter um controle
           financeiro maior sobre suas despesas.
         </p>
+
+        {/*Exibe o resumo financeiro das despesas*/}
+        <Dashboard 
+          totalExpenses={totalExpenses}
+          resultExpenses={resultExpenses}
+          pendingExpenses={pendingExpenses}
+        />
 
         {/* Envia a função de cadastro para o formulário. */}
         <ExpenseForm onAddExpense={addExpense} />
