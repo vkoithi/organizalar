@@ -27,14 +27,14 @@ function App() {
       name: "Conta de Água",
       situation: "Pendente",
       value: 120,
-      dueDate: "30/11/2026"
+      dueDate: "2026-11-30"
     },
     {
       id: "despesa-002",
       name: "Energia Elétrica",
       situation: "Pago",
       value: 230,
-      dueDate: "25/11/2026"
+      dueDate: "2026-11-25"
     }
   ])
 
@@ -51,8 +51,6 @@ function App() {
   }, 0)
 
   const pendingExpenses = totalExpenses - resultExpenses
-
-  console.log(resultExpenses)
 
   /** CADASTRAR DESPESA *
    * Recebe os dados enviados pelo ExpenseForm.
@@ -132,11 +130,7 @@ function App() {
         situation={expense.situation}
         value={expense.value}
         dueDate={expense.dueDate}
-
-        // Envia a função de exclusão com o ID da despesa.
         onRemoveExpense={() => removeExpense(expense.id)}
-
-        // Envia a função para marcar a despesa como paga.
         onMarkPaid={() => markExpensePaid(expense.id)}
       />
     )

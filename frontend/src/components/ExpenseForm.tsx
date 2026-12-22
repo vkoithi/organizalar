@@ -50,6 +50,9 @@ function ExpenseForm(props: ExpenseFormProps) {
         convertExpense,
         expenseDueDate
       )
+
+      // Restaura os campos aos valores iniciais após o cadastro.
+      event.currentTarget.reset()
     }
   }
 
@@ -68,12 +71,14 @@ function ExpenseForm(props: ExpenseFormProps) {
       </label>
 
       {/* Campo para informar o valor. */}
-      <label htmlFor="value">Ftota
+      <label htmlFor="value">
         Valor
         <input
           type="number"
           id="value"
           name="expenseValue"
+          min="0.01"
+          step="0.01"
           required
         />
       </label>

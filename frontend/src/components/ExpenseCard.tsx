@@ -1,3 +1,6 @@
+import { formatCurrency } from "../utils/formatCurrency"
+import { formatDate } from "../utils/formatDate"
+
 // Define quais informações e funções o componente recebe.
 type ExpenseCardProps = {
   name: string
@@ -20,8 +23,8 @@ function ExpenseCard(props: ExpenseCardProps) {
       <h2>{props.name}</h2>
       <span>{props.situation}</span>
 
-      <p>R$ {props.value}</p>
-      <p>{props.dueDate}</p>
+      <p>{formatCurrency(props.value)}</p>
+      <p>{formatDate(props.dueDate)}</p>
 
       {/* Exibe o botão somente quando a despesa estiver pendente. */}
       {props.situation === "Pendente" &&(

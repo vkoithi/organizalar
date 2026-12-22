@@ -1,3 +1,6 @@
+// Importando função de formatação da moeda real.
+import { formatCurrency } from "../utils/formatCurrency"
+
 // Define o formato das propriedades recebidas do App.
 type DashboardProps = {
   totalExpenses: number,
@@ -11,9 +14,9 @@ function Dashboard(props: DashboardProps) {
       <h2>Resumo Financeiro</h2>
 
       {/* Exibe o valor calculado pelo App. */}
-      <p>Total geral: {props.totalExpenses}</p>
-      <p>Pago {props.resultExpenses}</p>
-      <p>Pendente {props.pendingExpenses}</p>
+      <p>Total geral: {formatCurrency(props.totalExpenses)}</p>
+      <p>Pago {formatCurrency(props.resultExpenses)}</p>
+      <p>Pendente {formatCurrency(props.pendingExpenses)}</p>
     </section>
   )
 }
