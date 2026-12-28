@@ -19,14 +19,15 @@ function Dashboard(props: DashboardProps) {
         <strong className="value-view highlight">{formatCurrency(props.pendingExpenses)}</strong>
       </div>
     
-      <div className="expenses-view"> 
-        <p className="summary-view">Total geral</p>
-        <strong className="value-view">{formatCurrency(props.totalExpenses)}</strong>
-      </div>
-
-      <div className="expenses-view">
-        <p className="summary-view">Pago</p>
-        <strong className="value-view">{formatCurrency(props.resultExpenses)}</strong>
+      <div className="wrapper-expenses">
+        <div className="expenses-view">
+          <p className="summary-view">Total geral</p>
+          <strong className="value-view">{formatCurrency(props.totalExpenses)}</strong>
+        </div>
+        <div className="expenses-view">
+          <p className="summary-view">Pago</p>
+          <strong className="value-view">{formatCurrency(props.resultExpenses)}</strong>
+        </div>
       </div>
       
     </section>

@@ -23,4 +23,10 @@
     font-weight: 800;
     line-height: 1.1;
   }
+
+  .wrapper-expenses{
+    display: flex;
+    margin-top: 16px;
+    gap: 32px;
+  }
 }
