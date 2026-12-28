@@ -3,7 +3,6 @@
   color: var(--card-text);
   padding: 28px;
   border-radius: 28px;
-  text-align: left;
 
   & > h2 {
     color: var(--card-text);
@@ -29,4 +28,10 @@
     margin-top: 16px;
     gap: 32px;
   }
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
