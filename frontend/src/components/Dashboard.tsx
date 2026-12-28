@@ -10,13 +10,25 @@ type DashboardProps = {
 
 function Dashboard(props: DashboardProps) {
   return (
-    <section>
+    <section className="dashboard">
       <h2>Resumo Financeiro</h2>
 
       {/* Exibe o valor calculado pelo App. */}
-      <p>Total geral: {formatCurrency(props.totalExpenses)}</p>
-      <p>Pago {formatCurrency(props.resultExpenses)}</p>
-      <p>Pendente {formatCurrency(props.pendingExpenses)}</p>
+      <div className="expenses-view">
+        <p className="summary-view">Falta pagar</p>
+        <strong className="value-view highlight">{formatCurrency(props.pendingExpenses)}</strong>
+      </div>
+    
+      <div className="expenses-view"> 
+        <p className="summary-view">Total geral</p>
+        <strong className="value-view">{formatCurrency(props.totalExpenses)}</strong>
+      </div>
+
+      <div className="expenses-view">
+        <p className="summary-view">Pago</p>
+        <strong className="value-view">{formatCurrency(props.resultExpenses)}</strong>
+      </div>
+      
     </section>
   )
 }
