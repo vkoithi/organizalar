@@ -1,0 +1,26 @@
+.dashboard {
+  background-color: #0E2A20;
+  color: #FFFFFF;
+  padding: 28px;
+  border-radius: 28px;
+  text-align: left;
+
+  & > h2 {
+    color: #FFFFFF;
+  }
+
+  .summary-view {
+    font-size: 15px;
+    color: #B4CBBF;
+  }
+
+  .value-view {
+    font-size: 20px;
+  }
+
+  .highlight {
+    font-size: 44px;
+    font-weight: 800;
+    line-height: 1.1;
+  }
+}
