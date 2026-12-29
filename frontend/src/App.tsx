@@ -1,6 +1,4 @@
 import "./App.css"
-import "./components/ExpenseForm.css"
-import "./components/Dashboard.css"
 
 import { useState } from "react"
 

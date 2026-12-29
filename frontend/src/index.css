@@ -9,6 +9,8 @@
   --heading: 'Manrope', sans-serif;
   --bg-form: #FFFFFF;
   --border-form: #7D9086;
+  --bg-button: #C8F04B;
+  --text-button: #10211A;
 
   font: 18px/145% var(--sans);
   letter-spacing: 0.18px;

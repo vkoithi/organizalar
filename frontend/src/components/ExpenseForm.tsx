@@ -1,5 +1,8 @@
 import type { FormEvent } from "react"
 
+// Importação do arquivo de estilo do componente.
+import "./ExpenseForm.css"
+
 // Define a função que o formulário receberá do App.
 type ExpenseFormProps = {
   onAddExpense: (
@@ -98,10 +101,9 @@ function ExpenseForm(props: ExpenseFormProps) {
       </label>
 
       {/* Envia o formulário e executa handleSubmit. */}
-      <button type="submit">
+      <button type="submit" className="expense-form__button">
         Cadastrar despesa
       </button>
-
     </form>
   )
 }

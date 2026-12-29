@@ -1,6 +1,9 @@
 // Importando função de formatação da moeda real.
 import { formatCurrency } from "../utils/formatCurrency"
 
+// Importando o arquivo de estilo do componente.
+import "./Dashboard.css"
+
 // Define o formato das propriedades recebidas do App.
 type DashboardProps = {
   totalExpenses: number,

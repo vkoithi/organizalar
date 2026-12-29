@@ -21,3 +21,14 @@
   border: 1px solid var(--border-form);
   font: inherit;
 }
+
+.expense-form__button {
+  background-color: var(--bg-button);
+  color: var(--text-button);
+  height: 52px;
+  border: none;
+  border-radius: 26px;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
