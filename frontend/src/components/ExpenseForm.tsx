@@ -57,10 +57,10 @@ function ExpenseForm(props: ExpenseFormProps) {
   }
 
   return (
-    <form onSubmit={handleSubmit}>
+    <form onSubmit={handleSubmit} className="expense-form">
 
       {/* Campo para informar o nome da despesa. */}
-      <label htmlFor="name">
+      <label htmlFor="name" className="expense-form__label">
         Nome da despesa
         <input
           type="text"
@@ -71,7 +71,7 @@ function ExpenseForm(props: ExpenseFormProps) {
       </label>
 
       {/* Campo para informar o valor. */}
-      <label htmlFor="value">
+      <label htmlFor="value" className="expense-form__label">
         Valor
         <input
           type="number"
@@ -84,7 +84,7 @@ function ExpenseForm(props: ExpenseFormProps) {
       </label>
 
       {/* Campo para informar a data de vencimento. */}
-      <label htmlFor="dueDate">
+      <label htmlFor="dueDate" className="expense-form__label">
         Vencimento:
         <input
           type="date"

@@ -35,3 +35,15 @@ main {
   flex-direction: column;
   gap: 20px;
 }
+
+.expense-form {
+  gap: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.expense-form__label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
