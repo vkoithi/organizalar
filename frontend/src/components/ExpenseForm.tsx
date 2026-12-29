@@ -67,6 +67,7 @@ function ExpenseForm(props: ExpenseFormProps) {
           id="name"
           name="expenseName"
           required
+          className="expense-form__input"
         />
       </label>
 
@@ -80,6 +81,7 @@ function ExpenseForm(props: ExpenseFormProps) {
           min="0.01"
           step="0.01"
           required
+          className="expense-form__input"
         />
       </label>
 
@@ -91,6 +93,7 @@ function ExpenseForm(props: ExpenseFormProps) {
           id="dueDate"
           name="expenseDueDate"
           required
+          className="expense-form__input"
         />
       </label>
 

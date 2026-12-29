@@ -40,10 +40,22 @@ main {
   gap: 16px;
   display: flex;
   flex-direction: column;
+  padding: 20px;
+  border-radius: 28px;
+  background-color: var(--bg-form);
+  
 }
 
 .expense-form__label {
   display: flex;
   flex-direction: column;
   gap: 6px;
+}
+
+.expense-form__input {
+  height: 48px;
+  padding: 0 14px;
+  border-radius: 14px;
+  border: 1px solid var(--border-form);
+  font: inherit;
 }
