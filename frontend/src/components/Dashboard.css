@@ -1,0 +1,31 @@
+.dashboard {
+  background-color: var(--card-bg);
+  color: var(--card-text);
+  padding: 28px;
+  border-radius: 28px;
+
+  & > h2 {
+    color: var(--card-text);
+  }
+
+  .summary-view {
+    font-size: 15px;
+    color: var(--card-text-discret);
+  }
+
+  .value-view {
+    font-size: 20px;
+  }
+
+  .highlight {
+    font-size: 44px;
+    font-weight: 800;
+    line-height: 1.1;
+  }
+
+  .wrapper-expenses{
+    display: flex;
+    margin-top: 16px;
+    gap: 32px;
+  }
+}
