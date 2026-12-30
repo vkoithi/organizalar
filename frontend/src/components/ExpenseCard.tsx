@@ -1,6 +1,8 @@
 import { formatCurrency } from "../utils/formatCurrency"
 import { formatDate } from "../utils/formatDate"
 
+import "./ExpenseCard.css"
+
 // Define quais informações e funções o componente recebe.
 type ExpenseCardProps = {
   name: string
@@ -17,32 +19,39 @@ type ExpenseCardProps = {
 
 function ExpenseCard(props: ExpenseCardProps) {
   return (
-    <section>
+    <section className="expense-card">
         
       {/* Informações da despesa */}
-      <h2>{props.name}</h2>
-      <span>{props.situation}</span>
-
-      <p>{formatCurrency(props.value)}</p>
-      <p>{formatDate(props.dueDate)}</p>
+      <div className="expense-card__top">
+        <div className="expense-card__info">
+          <h2>{props.name}</h2>
+          <p>{formatDate(props.dueDate)}</p>
+        </div>
+        <div className="expense-card__values">
+          <p>{formatCurrency(props.value)}</p>
+          <span>{props.situation}</span>
+        </div>
+      </div>
 
       {/* Exibe o botão somente quando a despesa estiver pendente. */}
-      {props.situation === "Pendente" &&(
+      <div className="expense-card__actions">
+        {props.situation === "Pendente" &&(
+          <button
+            type="button"
+            onClick={props.onMarkPaid}
+          >
+          Marcar como paga
+          </button>
+        )}
+        
+        {/* Remove apenas a despesa correspondente. */}
         <button
           type="button"
-          onClick={props.onMarkPaid}
+          onClick={props.onRemoveExpense}
         >
-        Marcar como paga
+          Excluir
         </button>
-      )}
-      
-      {/* Remove apenas a despesa correspondente. */}
-      <button
-        type="button"
-        onClick={props.onRemoveExpense}
-      >
-        Excluir despesa
-      </button>
+      </div>
     </section>
   )
 }

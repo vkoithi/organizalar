@@ -1,0 +1,14 @@
+.expense-card {
+    background-color: var(--bg-form);
+    padding: 16px;
+    border-radius: 20px;
+}
+
+.expense-card__top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.expense-card__values {
+    text-align: right;
+}
