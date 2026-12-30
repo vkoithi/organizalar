@@ -1,4 +1,7 @@
 .expense-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
     background-color: var(--bg-form);
     padding: 16px;
     border-radius: 20px;
@@ -11,4 +14,26 @@
 
 .expense-card__values {
     text-align: right;
+}
+
+.expense-card__actions {
+    display: flex;
+    gap: 8px;
+}
+
+.expense-card__button {
+    height: 44px;
+    padding: 0 16px;
+    background-color: var(--bg);
+    color: var(--text);
+    border: none;
+    border-radius: 22px;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+}
+
+.expense-card__button--primary {
+    background-color: var(--card-bg);
+    color: var(--card-text);
 }

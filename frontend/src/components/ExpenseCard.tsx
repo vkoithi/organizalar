@@ -39,6 +39,7 @@ function ExpenseCard(props: ExpenseCardProps) {
           <button
             type="button"
             onClick={props.onMarkPaid}
+            className="expense-card__button expense-card__button--primary"
           >
           Marcar como paga
           </button>
@@ -48,6 +49,7 @@ function ExpenseCard(props: ExpenseCardProps) {
         <button
           type="button"
           onClick={props.onRemoveExpense}
+          className="expense-card__button"
         >
           Excluir
         </button>
